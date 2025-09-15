@@ -1,9 +1,10 @@
-# How to change the PageUp and PageDown key behavior in WinForms DataGrid ?
+# How to change the PageUp and PageDown key behavior in WinForms DataGrid?
 
 ## About the sample
-This example illustrates how to change the PageUp and PageDown key behavior in WinForms DataGrid?
+This example illustrates how to change the PageUp and PageDown key behavior in WinForms DataGrid.
 
 By default, in [WinForms DataGrid](https://www.syncfusion.com/winforms-ui-controls/datagrid) (SfDataGrid), if **PageUp** or **PageDown** key is pressed, then the DataGrid will be scrolled to the previous set of rows or the next set of rows that are not displayed in the view.
+
 You can change this behavior like **Tab** key navigation that moves the current cell to next cell of the same row by overriding [HandleKeyOperations](https://help.syncfusion.com/cr/windowsforms/Syncfusion.WinForms.DataGrid.Interactivity.RowSelectionController.html#Syncfusion_WinForms_DataGrid_Interactivity_RowSelectionController_HandleKeyOperations_System_Windows_Forms_KeyEventArgs_) method in [CellSelectionController](https://help.syncfusion.com/cr/windowsforms/Syncfusion.WinForms.DataGrid.Interactivity.CellSelectionController.html) / [RowSelectionController](https://help.syncfusion.com/cr/windowsforms/Syncfusion.WinForms.DataGrid.Interactivity.RowSelectionController.html) class and setting it to [SfDataGrid.SelectionController](https://help.syncfusion.com/cr/windowsforms/Syncfusion.WinForms.DataGrid.SfDataGrid.html#Syncfusion_WinForms_DataGrid_SfDataGrid_SelectionController) property. When [SelectionUnit](https://help.syncfusion.com/cr/windowsforms/Syncfusion.WinForms.DataGrid.SfDataGrid.html#Syncfusion_WinForms_DataGrid_SfDataGrid_SelectionUnit) is [Cell](https://help.syncfusion.com/cr/windowsforms/Syncfusion.WinForms.DataGrid.Enums.SelectionUnit.html), you have to override CellSelectionController and when [SelectionUnit](https://help.syncfusion.com/cr/windowsforms/Syncfusion.WinForms.DataGrid.SfDataGrid.html#Syncfusion_WinForms_DataGrid_SfDataGrid_SelectionUnit) is [Row](https://help.syncfusion.com/cr/windowsforms/Syncfusion.WinForms.DataGrid.Enums.SelectionUnit.html), you have to override RowSelectionController class.
 
 ### Cell Selection
